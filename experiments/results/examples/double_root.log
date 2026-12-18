@@ -1,0 +1,6 @@
+   id status full_lower full_upper direct_lower direct_upper
+1 EX1     ok   3.89e-16  -2.22e-16     4.44e-16    -2.22e-16
+2 EX2     ok  -1.11e-16   4.44e-16    -1.11e-16     4.44e-16
+3 EX3     ok   1.67e-16  -2.08e-17     2.25e-08    -2.08e-17
+4 EX4     ok  -3.33e-16   0.00e+00    -3.33e-16     0.00e+00
+5 EX5     ok  -4.44e-16  -3.05e-16     6.42e-08    -8.68e-07

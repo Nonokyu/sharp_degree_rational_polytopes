@@ -1,0 +1,53 @@
+ok   a. vertices are (1/6,1/3), (4/9,5/9), (1/3,2/3), (2/3,5/6)
+ok   a. the four points satisfy the four rows, each with exactly two rows active
+ok   a. the six pairwise intersections of the boundary lines are the four vertices, (1,1) and (0,0); only the four are feasible
+ok   a. X is bounded: the rows give 0 <= s1 <= 1 and s1/2 <= s0 <= 4 s1/5 (the pairs force 1 - s1 >= 0 and s1 >= 0)
+ok   a. (G1), (G2), (G4): 1/6 <= s_a <= 5/6 on X (affine, checked at the vertices), so Sigma is empty
+ok   a. (G3) with kappa = 108/5: |d_a| <= 3 at the vertices and s_a(1 - s_a) >= 5/36
+ok   a. d_1 = 2 - 3(1-s0) - 3(1-s1), d_0 = -2 + 4(1-s0) + (1-s1)
+ok   a. phi_1 = -(3t+1), phi_0 = -(2t+1), chi = t^2 + 7t - 1
+ok   a. E = 6t^2 - 1, D = t^2 + 1
+ok   a. L = -6t^6 + 31t^5 - 13t^4 - 22t^3 - 8t^2 - 4t - 1
+ok   a. normal form equals the definition of f exactly at 169 rational points of X
+ok   a. (t, eta) of the reconstructed points are the given ones
+ok   b. phi_1 < 0 and phi_0 < 0 on [5/4, 2] (affine: end points)
+ok   b. 3t^2 - 7t - 4 < 0 on [5/4, 2] (convex: end points)
+ok   b. 48t^2 - 34t - 25 > 0 on [5/4, 2] (positive at 5/4 and increasing there)
+ok   b. these two inequalities are 1/4 < (2t+1)/(t(3t+1)) < 16/25
+ok   c. E > 0 and D > 0 on [5/4, 2]
+ok   c. D^2 phi_1 phi_0 - t E^2 = -L (so sign h' = sign(-L) where D, E > 0)
+ok   c. L(5/4) < 0 < L(2)
+     L(5/4) = -44013/2048,  L(2) = 183
+ok   c. L has exactly one root in (5/4, 2) (Sturm)
+     real roots of L in (0, 100): 2
+     t* ~ 1.487128183822,  eta* ~ 0.699523579785,  M ~ 0.173956649555,  (s0*, s1*) ~ (0.432651, 0.618493)
+ok   c. t* in (5/4, 2) and eta* in (1/2, 4/5)
+ok   c. h(t*) equals chi/t - 2E/D at t* (to 1e-12), and exceeds h(5/4) and h(2)
+     h(5/4) = 0.156166988,  h(2) = 0.133399735
+ok   d. deg_t of z t D - (chi D - 2 t E) is 4 with constant leading coefficient -1
+ok   d. the interpolated resultant reproduces two further evaluations (degree <= 6 in z)
+     primitive part of the resultant, ascending: [-892, -6396, 70787, -26773, 3846, -247, 6]
+ok   d. primitive resultant equals the stated R(z), degree 6
+ok   d. R changes sign across the enclosure of M of width < 1e-50 (M is a root of R)
+ok   d. R has exactly one real root in (1739/10000, 1740/10000) (Sturm), and the enclosure of M lies in it
+ok   d. R mod 13 has degree 6, z^(13^6) = z, gcd with z^(13^2) - z and z^(13^3) - z trivial
+     (information) R mod 29 is irreducible
+     (information) R mod 37 is irreducible
+     (information) R mod 73 is irreducible
+     (information) R mod 79 is irreducible
+     (information) R mod 97 is irreducible
+     smallest prime with irreducible reduction: 13
+     monic reduction modulo 13, ascending: [3, 0, 9, 12, 4, 0, 1]
+ok   e. grid maximum of f (definition) on X is below M and within 1e-4 of it
+     grid maximum 0.173955507,  M 0.173956650; values at the vertices: [-0.525, 0.15, 0.0, -0.225]
+ok   f. causal realisation: positive cells and strict e-positivity (e = 1/20) at the four vertices
+     smallest conditional cell probability over the vertices: 13/300
+ok   f. P(A=1|U=1) = 1/(1+eta) in [5/9, 2/3] and P(A=1|U=0) = 1/(1+t) in [1/3, 4/9] on X
+ok   SymPy: normal form identity (symbolic)
+ok   SymPy: L is irreducible over Q
+ok   SymPy: primitive resultant equals R(z)
+ok   SymPy: R(z) is irreducible over Q
+ok   SymPy: gradient of f in (s0, s1) vanishes at the point (to 1e-35)
+ok   SymPy: Hessian of f is negative definite at the point
+     SymPy: Hessian [[-17.70928465822345, 7.284931559769162], [7.284931559769162, -7.823048895388074]]
+ALL CHECKS PASSED

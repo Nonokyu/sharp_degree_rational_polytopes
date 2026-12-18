@@ -1,0 +1,33 @@
+{"window": 1, "event": "open", "time": 1797294875.684365, "sentinel": 0.915999999999997, "ratio": 0.9913419913419966}
+{"window": 1, "event": "close", "time": 1797295296.831778, "sentinel": null, "ratio": null, "reason": "interference"}
+{"window": 2, "event": "open", "time": 1797295302.7853143, "sentinel": null, "ratio": null}
+{"window": 3, "event": "open", "time": 1797295655.6160626, "sentinel": 0.934000000000026, "ratio": 1.0108225108225477}
+{"window": 3, "event": "close", "time": 1797296080.5736887, "sentinel": null, "ratio": null, "reason": "interference"}
+{"window": 4, "event": "open", "time": 1797296086.1753435, "sentinel": null, "ratio": null}
+{"window": 5, "event": "open", "time": 1797296213.6150205, "sentinel": 0.941, "ratio": 1.018398268398277}
+{"window": 5, "event": "close", "time": 1797296287.5180357, "sentinel": 0.922, "ratio": 0.9978354978355065, "reason": "interference"}
+{"window": 6, "event": "open", "time": 1797296292.5416186, "sentinel": null, "ratio": null}
+{"window": 7, "event": "open", "time": 1797296419.8912885, "sentinel": 0.921, "ratio": 0.9967532467532554}
+{"window": 8, "event": "open", "time": 1797296450.4996605, "sentinel": 0.923, "ratio": 0.9989177489177575}
+{"window": 9, "event": "open", "time": 1797296566.910443, "sentinel": 0.932999999999999, "ratio": 1.0097402597402674}
+{"window": 9, "event": "close", "time": 1797296852.6937172, "sentinel": 0.93, "ratio": 1.0064935064935152, "reason": "interference"}
+{"window": 10, "event": "open", "time": 1797296858.5757277, "sentinel": 0.936, "ratio": 1.0129870129870218}
+{"window": 10, "event": "close", "time": 1797297144.0108893, "sentinel": null, "ratio": null, "reason": "interference"}
+{"window": 11, "event": "open", "time": 1797297216.6891043, "sentinel": 0.926000000000016, "ratio": 1.0021645021645282}
+{"window": 12, "event": "open", "time": 1797297351.8360426, "sentinel": 0.935000000000002, "ratio": 1.0119047619047727}
+{"window": 12, "event": "close", "time": 1797297496.6112244, "sentinel": null, "ratio": null, "reason": "interference"}
+{"window": 13, "event": "open", "time": 1797297502.165786, "sentinel": null, "ratio": null}
+{"window": 14, "event": "open", "time": 1797297664.6007068, "sentinel": 0.931000000000004, "ratio": 1.0075757575757707}
+{"window": 14, "event": "close", "time": 1797297828.8177106, "sentinel": 0.924000000000007, "ratio": 1.0000000000000162, "reason": "interference"}
+{"window": 15, "event": "open", "time": 1797297836.6994412, "sentinel": 0.920000000000016, "ratio": 0.9956709956710216}
+{"window": 15, "event": "close", "time": 1797297936.7665834, "sentinel": null, "ratio": null, "reason": "interference"}
+{"window": 16, "event": "open", "time": 1797298129.5726888, "sentinel": 0.927000000000021, "ratio": 1.0032467532467846}
+{"window": 16, "event": "close", "time": 1797298236.7396388, "sentinel": null, "ratio": null, "reason": "interference"}
+{"window": 17, "event": "open", "time": 1797298324.36561, "sentinel": 0.921999999999997, "ratio": 0.9978354978355032}
+{"window": 17, "event": "close", "time": 1797298354.3293974, "sentinel": null, "ratio": null, "reason": "interference"}
+{"window": 18, "event": "open", "time": 1797298360.2558506, "sentinel": null, "ratio": null}
+{"window": 19, "event": "open", "time": 1797298622.8753898, "sentinel": 0.929000000000002, "ratio": 1.0054112554112662}
+{"window": 19, "event": "close", "time": 1797298954.3120081, "sentinel": null, "ratio": null, "reason": "interference"}
+{"window": 20, "event": "open", "time": 1797299217.3670733, "sentinel": 0.93199999999996, "ratio": 1.008658008657974}
+{"window": 20, "event": "close", "time": 1797299836.1663542, "sentinel": null, "ratio": null, "reason": "interference"}
+{"window": 21, "event": "open", "time": 1797300071.6111653, "sentinel": 0.932000000000016, "ratio": 1.0086580086580348}

@@ -1,0 +1,97 @@
+raw results: 7500 lines from 4 cores
+status by round: 
+                  
+                      1    2    3    4    5    6
+  ok               1570 1370 1370 1370 1370  400
+  skipped_r1_limit    0   10   10   10   10    0
+  timeout            10    0    0    0    0    0
+PRE tasks reproducing the stored SCIP input exactly: 2000 of 2000
+instance-method pairs: 1980; limit 10, ok 1970
+relative spread over rounds (IQR / median), finished pairs: median 0.004, 90% quantile 0.025
+sizes:
+     cond inst  N         rows            nX              eX              fX
+      OS2   20  4           20        20--47          40--95          29--63
+      OS3   20  6           30      160--396      480--1,197      572--1,387
+      OS4   20  8           40    480--2,712   1,920--11,076   3,296--18,608
+      OS5   20 10           50 4,048--27,790 20,240--139,965 44,520--302,495
+      FP2   20  8           36           256           1,024           1,792
+      FP3   20 12           52  2,596--4,096  15,576--24,576  43,349--67,584
+  N4_nT32   10  4     143--155            32        175--187        286--310
+  N8_nT32   10  8     151--163           512    3,824--4,016  10,944--11,712
+ N16_nT32   10 16     167--179      $2^{17}$              --              --
+ N32_nT32   10 32     199--211      $2^{33}$              --              --
+  N8_nT16   10  8       60--67           256    1,600--1,712    4,224--4,672
+  N8_nT64   10  8     340--357         1,024    8,384--8,656  24,832--25,920
+ N8_nT128   10  8     742--778         2,048  17,904--18,464  54,192--56,448
+ N8_nT256   10  8 1,559--1,614         4,096              --              --
+       nT           eT           fT          lps          lex lex_over_bound
+   20--47       40--95       29--63       34--76     112--252      0.9438202
+  78--176     164--390     111--276     132--349     417--944      0.9843587
+ 105--397     233--960     168--754     213--893   567--2,178      0.9931601
+ 252--960   566--2,417   404--1,996   511--2,425 1,352--5,341      0.9971994
+       16           32           24           26           91      0.8666667
+   36--42       72--84       48--55       52--65     195--226      0.9416667
+       32     175--187     286--310     216--247     305--317      0.9548193
+       32     175--187     286--310     216--247     305--317      0.9548193
+       32     175--187     286--310     216--247     305--317      0.9548193
+       32     175--187     286--310     216--247     305--317      0.9548193
+       16       68--75     104--118       76--96     134--142      0.9102564
+       64     396--413     664--698     509--561     654--671      0.9781341
+      128     863--898 1,469--1,540 1,152--1,250 1,376--1,412      0.9894884
+      256 1,818--1,866 3,113--3,216 2,422--2,577 2,833--2,888      0.9948329
+ENUM-LEX: linear programs / bound of Proposition S1: max 0.997 over 200 instances (200 within the bound)
+median paired ratios (instances with both finished) and projection share of ENUM-LP:
+     cond X_over_LP LEX_over_LP CERT_over_LP SCIPX_over_LP SCIPT_over_LP
+      OS2      0.75        3.22        96.08       14.5165         13.58
+      OS3      1.52        5.04        94.77        3.1655          8.55
+      OS4      4.64        5.89        73.12        0.9247         12.40
+      OS5     16.27        6.00        51.19        0.3252         17.87
+      FP2     12.86        6.00        75.64       32.5410         20.99
+      FP3     94.55       10.41        33.75        8.6482          6.12
+  N4_nT32      2.04        1.71        68.06        3.7100          3.97
+  N8_nT32     18.09        1.82        26.50        2.5814          2.08
+ N16_nT32        NA        2.38         9.03        1.0325          1.33
+ N32_nT32        NA        2.66         2.62        0.7012          1.07
+  N8_nT16     12.19        2.23        61.03       10.1204          4.81
+  N8_nT64     17.65        1.76        10.80        0.8325          1.39
+ N8_nT128     14.05        1.58         3.89        0.2425          1.14
+ N8_nT256        NA        1.43         1.90        0.0671          1.06
+ LP_faster_than_SCIPX proj_share
+                   20      0.423
+                   20      0.540
+                    8      0.653
+                    1      0.741
+                   20      0.714
+                   20      0.860
+                   10      0.829
+                   10      0.934
+                    5      0.979
+                    0      0.996
+                   10      0.848
+                    1      0.974
+                    0      0.991
+                    0      0.997
+certified references: 200 of 200 instances
+SCIP against the certified enclosures:
+ method     tol endpoints optimal limit error no_ref outside inside undecided
+ SCIP-T default       400     400     0     0      0     400      0         0
+ SCIP-X default       400     400     0     0      0     400      0         0
+ SCIP-T   tight       400     359    40     1      0     293     66         0
+ SCIP-X   tight       400     376    24     0      0     327     49         0
+  med_abs  max_out   max_in
+ 1.14e-06 6.09e-06 0.00e+00
+ 1.19e-06 1.42e-05 0.00e+00
+ 1.06e-09 1.79e-08 5.07e-10
+ 1.23e-09 5.54e-08 6.52e-10
+decomposition (form = reported - f(xhat), reev = f(xhat) - exact, oriented outward):
+ method     tol endpoints reev_inside reev_out_1e12 med_reev max_reev_out
+ SCIP-T default       400         215            20 7.53e-16     5.31e-09
+ SCIP-X default       400         208            11 3.85e-15     6.08e-08
+ SCIP-T   tight       359         219            83 7.66e-11     5.73e-09
+ SCIP-X   tight       376         165           172 2.53e-10     5.54e-08
+ med_form max_form max_viol viol_when_out
+ 1.21e-06 6.09e-06 8.61e-08            20
+ 1.29e-06 1.42e-05 7.68e-08            11
+ 1.12e-09 1.79e-08 2.17e-09            83
+ 3.37e-14 1.30e-08 8.98e-10           172
+floating-point enumerations, round 1: largest distance to the enclosures 5.6e-16 ENUM-LEX; 5.6e-16 ENUM-LP; 5.6e-16 ENUM-X (570 results)

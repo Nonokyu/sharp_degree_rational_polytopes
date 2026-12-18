@@ -1,0 +1,13 @@
+vertices:
+      [,1]     [,2]
+x 0.166667 0.333333
+x 0.444444 0.555556
+x 0.333333 0.666667
+x 0.666667 0.833333
+
+  edge   face vertex 
+     3      1      4 
+enumeration: max 0.173956649555 (face),  min -0.525000000000 (vertex)
+multistart search: max 0.173956649555,  min -0.525000000000
+largest candidate that is not of type (iii): 0.156166988476 (below the maximum by 1.779e-02)
+ALL CHECKS PASSED

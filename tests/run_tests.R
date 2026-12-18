@@ -1,0 +1,36 @@
+# Run all deterministic tests from the project root: Rscript tests/run_tests.R
+source("R/probabilities.R")
+source("R/bounds.R")
+source("R/ond.R")
+source("R/solver.R")
+source("R/examples.R")
+source("R/exact.R")
+source("R/exact_q.R")
+source("R/polytope.R")
+source("R/enum_general.R")
+source("R/enum_models.R")
+source("R/exact_T.R")
+ROOT <- getwd()                       # project root, for tests that read frozen inputs
+testthat::test_file("tests/test_core.R", reporter = "summary", stop_on_failure = TRUE)
+testthat::test_file("tests/test_solver.R", reporter = "summary", stop_on_failure = TRUE)
+testthat::test_file("tests/test_exact.R", reporter = "summary", stop_on_failure = TRUE)
+testthat::test_file("tests/test_exact_q.R", reporter = "summary", stop_on_failure = TRUE)
+testthat::test_file("tests/test_polytope.R", reporter = "summary", stop_on_failure = TRUE)
+testthat::test_file("tests/test_enum_general.R", reporter = "summary", stop_on_failure = TRUE)
+# The compiled enumeration: the same test file with gen_bounds bound to gen_bounds_cpp. Skipped, with a
+# message, if the kernels cannot be built (no compiler, Rcpp, GMP or cddlib).
+source("R/enum_general_cpp.R")
+if (isTRUE(tryCatch({ enum_cpp_load(); TRUE }, error = function(err) { message("compiled kernels not available: ", conditionMessage(err)); FALSE }))) {
+  cpp_env <- new.env(parent = globalenv())
+  assign("gen_bounds", function(pr, route = c("faces", "projection"), ...) gen_bounds_cpp(pr, match.arg(route), check = TRUE), cpp_env)
+  cat("enum_general with the compiled kernels\n")
+  testthat::test_file("tests/test_enum_general.R", reporter = "summary", stop_on_failure = TRUE, env = cpp_env)
+  # the same tests with the projection route replaced by T(X) computed by linear programs over X (route "direct")
+  direct_env <- new.env(parent = globalenv())
+  assign("gen_bounds", function(pr, route = c("faces", "projection"), ...) { route <- match.arg(route)
+    gen_bounds_cpp(pr, if (route == "projection") "direct" else "faces", check = TRUE) }, direct_env)
+  cat("enum_general with the direct projection\n")
+  testthat::test_file("tests/test_enum_general.R", reporter = "summary", stop_on_failure = TRUE, env = direct_env)
+  testthat::test_file("tests/test_enum_cpp.R", reporter = "summary", stop_on_failure = TRUE)
+  testthat::test_file("tests/test_equality_exact.R", reporter = "summary", stop_on_failure = TRUE)
+}

@@ -1,0 +1,25 @@
+
+== EX1 (OS): N = 4, rows 16, dim X 4 (29 vertices), dim T 4 (29 vertices, 58 edges, 40 two-faces); RD -0.220197
+  lower: fbar in [-0.255936836574, -0.255936836574] (face_stationary); Delta_T positive [0.000207, 0.000207]; Delta_X positive [0.000207, 0.000207]; exact_q face_stationary, attained TRUE
+  upper: fbar in [0.143889456696, 0.143889456696] (vertex); Delta_T equal [0, 0]; Delta_X equal [0, 0]; exact_q vertex, attained TRUE
+  deg L on the faces: deg0 0 deg1 0 deg2 0 deg3 0 deg4 0 deg5 18 deg6 12 
+
+== EX2 (OS): N = 4, rows 16, dim X 4 (30 vertices), dim T 4 (30 vertices, 60 edges, 41 two-faces); RD 0.0796724
+  lower: fbar in [-0.219448887089, -0.219448887089] (vertex); Delta_T equal [0, 0]; Delta_X equal [0, 0]; exact_q vertex, attained TRUE
+  upper: fbar in [0.24690508157, 0.24690508157] (face_stationary); Delta_T positive [0.000293, 0.000293]; Delta_X positive [0.000293, 0.000293]; exact_q face_stationary, attained TRUE
+  deg L on the faces: deg0 0 deg1 0 deg2 0 deg3 0 deg4 0 deg5 23 deg6 12 
+
+== EX3 (FP): N = 8, rows 36, dim X 8 (256 vertices), dim T 4 (16 vertices, 32 edges, 24 two-faces); RD 0.240173
+  lower: fbar in [-0.25260986677, -0.25260986677] (face_stationary_sqrt); Delta_T positive [0.00158, 0.00158]; Delta_X positive [0.000202, 0.000202]
+  upper: fbar in [0.0539614096426, 0.0539614096426] (edge_stationary); Delta_T equal [0, 0]; Delta_X equal_exact [0, 0]
+  deg L on the faces: deg0 0 deg1 0 deg2 0 deg3 0 deg4 0 deg5 16 deg6 0 
+
+== EX4 (OS): N = 4, rows 20, dim X 3 (9 vertices), dim T 3 (9 vertices, 15 edges, 8 two-faces); RD 0.2
+  lower: fbar in [-0.293901196842, -0.293901196842] (vertex); Delta_T equal_no_candidates [0, 0]; Delta_X equal [0, 0]; exact_q vertex, attained TRUE
+  upper: fbar in [0, 0] (vertex+t_equals_1); Delta_T equal_no_candidates [0, 0]; Delta_X equal [0, 0]; exact_q closure_RD, attained FALSE
+  deg L on the faces: deg0 2 deg1 1 deg2 0 deg3 0 deg4 0 deg5 0 deg6 0 
+
+== EX5 (OS): N = 4, rows 12, dim X 4 (16 vertices), dim T 4 (16 vertices, 32 edges, 24 two-faces); RD 0.244023
+  lower: fbar in [-0.349078364633, -0.349078364633] (face_stationary_sqrt); Delta_T positive [4.67e-06, 4.67e-06]; Delta_X positive [4.67e-06, 4.67e-06]; exact_q face_stationary_sqrt, attained TRUE
+  upper: fbar in [0.22404821075, 0.22404821075] (face_stationary_sqrt); Delta_T positive [0.022, 0.022]; Delta_X positive [0.022, 0.022]; exact_q face_stationary_sqrt, attained TRUE
+  deg L on the faces: deg0 0 deg1 0 deg2 0 deg3 0 deg4 0 deg5 16 deg6 0 

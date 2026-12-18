@@ -1,0 +1,79 @@
+== tasks
+results 7500; status ok 7450, skipped_r1_limit 40, timeout 10
+timeouts: ENUM-X N8_nT256 round 1
+tasks repeated three times (first run < 1 s): 4858 of 7450
+spread over rounds, instance-method pairs with median >= 0.1 s: 994 pairs; IQR/median median 0.00455, 90% quantile 0.0222
+== shared server (control logs, windows)
+log lines: windows opened 385; rejected by sentinel 61 (of which sentinel interrupted, None: 61); sentinel drift requeues 0; closing sentinel failed 29; blocks discarded for interference 285; worker start-up failures 1
+blocks requeued after a failed sentinel: 149
+sentinel ratios of the saved results: 0.913 to 1.05
+results by baseline regime: PROTOCOL_TIMED_RUN baselines, two-sided 10 % 7500
+results on a core other than the original: 738
+first and last result: 2026-12-15 12:02:18 / 2026-12-16 12:55:55
+== projection: ENUM-LEX against ENUM-LP (round 1)
+instances 200; points found that are not vertices of T(X): ENUM-LP in 37, ENUM-LEX in 0; same vertex count in 200
+median ratio of linear programs LEX/LP by condition: FP2 3.50, FP3 3.55, N16_nT32 1.36, N32_nT32 1.36, N4_nT32 1.36, N8_nT128 1.18, N8_nT16 1.55, N8_nT256 1.13, N8_nT32 1.36, N8_nT64 1.23, OS2 3.32, OS3 2.82, OS4 2.52, OS5 2.31
+median ratio of projection times LEX/LP by condition (round 1): FP2 8.00, FP3 11.9, N16_nT32 2.40, N32_nT32 2.66, N4_nT32 1.87, N8_nT128 1.58, N8_nT16 2.46, N8_nT256 1.43, N8_nT32 1.88, N8_nT64 1.78, OS2 6.50, OS3 8.45, OS4 8.61, OS5 7.84
+== SCIP
+kappa0 / kappa: B1 2.17-11.8; B2 1.16-1.55
+SCIP endpoint status by round: 
+                
+                 error: Exception optimal timelimit
+  SCIP-T default                0    2000         0
+  SCIP-T tight                  1     359        40
+  SCIP-X default                0    2000         0
+  SCIP-X tight                  0     376        24
+tight time limits by condition: 
+          
+           SCIP-T SCIP-X
+  FP3           6      0
+  N16_nT32      3      0
+  N32_nT32      3      2
+  N4_nT32       3      2
+  N8_nT128      2      4
+  N8_nT256      3      2
+  N8_nT32       3      0
+  N8_nT64       1      0
+  OS2           1      2
+  OS3           3      4
+  OS4           4      3
+  OS5           8      5
+tight non-optimal non-limit: SCIP-T B1_OS4_15 upper error: Exception
+default rounds 1-5: endpoints at the limit 0; other non-optimal 0
+== accuracy by condition (default, largest outward error)
+SCIP-X default: max outward by condition: FP2 0.00000288, FP3 0.0000142, N16_nT32 0.00000259, N32_nT32 0.00000223, N4_nT32 0.00000230, N8_nT128 0.00000256, N8_nT16 0.00000159, N8_nT256 0.00000290, N8_nT32 0.00000215, N8_nT64 0.00000239, OS2 0.0000132, OS3 0.00000439, OS4 0.00000332, OS5 0.00000279
+SCIP-X tight: max outward by condition: FP2 0.0000000111, FP3 0.0000000554, N16_nT32 0.00000000197, N32_nT32 0.00000000255, N4_nT32 0.00000000237, N8_nT128 0.00000000247, N8_nT16 0.00000000161, N8_nT256 0.00000000250, N8_nT32 0.00000000242, N8_nT64 0.00000000233, OS2 0.0000000127, OS3 0.00000000676, OS4 0.00000000234, OS5 0.00000000309
+SCIP-T default: max outward by condition: FP2 0.00000277, FP3 0.00000518, N16_nT32 0.00000236, N32_nT32 0.00000236, N4_nT32 0.00000236, N8_nT128 0.00000227, N8_nT16 0.00000217, N8_nT256 0.00000278, N8_nT32 0.00000236, N8_nT64 0.00000212, OS2 0.00000609, OS3 0.00000387, OS4 0.00000242, OS5 0.00000306
+SCIP-T tight: max outward by condition: FP2 0.00000000323, FP3 0.0000000179, N16_nT32 0.00000000197, N32_nT32 0.00000000197, N4_nT32 0.00000000197, N8_nT128 0.00000000221, N8_nT16 0.00000000173, N8_nT256 0.00000000241, N8_nT32 0.00000000197, N8_nT64 0.00000000228, OS2 0.00000000573, OS3 0.00000000543, OS4 0.00000000374, OS5 0.00000000297
+default: largest outward error outside OS2: 0.0000142; in OS2: 0.0000132
+== end to end against ENUM-LP (median times over rounds, per instance)
+     cond X_over_LP LEX_over_LP CERT_over_LP SCIPX_over_LP SCIPT_over_LP
+      OS2      0.75        3.22        96.08       14.5165         13.58
+      OS3      1.52        5.04        94.77        3.1655          8.55
+      OS4      4.64        5.89        73.12        0.9247         12.40
+      OS5     16.27        6.00        51.19        0.3252         17.87
+      FP2     12.86        6.00        75.64       32.5410         20.99
+      FP3     94.55       10.41        33.75        8.6482          6.12
+  N4_nT32      2.04        1.71        68.06        3.7100          3.97
+  N8_nT32     18.09        1.82        26.50        2.5814          2.08
+ N16_nT32        NA        2.38         9.03        1.0325          1.33
+ N32_nT32        NA        2.66         2.62        0.7012          1.07
+  N8_nT16     12.19        2.23        61.03       10.1204          4.81
+  N8_nT64     17.65        1.76        10.80        0.8325          1.39
+ N8_nT128     14.05        1.58         3.89        0.2425          1.14
+ N8_nT256        NA        1.43         1.90        0.0671          1.06
+ LP_faster_than_SCIPX proj_share
+                   20      0.423
+                   20      0.540
+                    8      0.653
+                    1      0.741
+                   20      0.714
+                   20      0.860
+                   10      0.829
+                   10      0.934
+                    5      0.979
+                    0      0.996
+                   10      0.848
+                    1      0.974
+                    0      0.991
+                    0      0.997

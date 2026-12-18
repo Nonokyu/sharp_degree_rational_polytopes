@@ -1,0 +1,51 @@
+# 2026-12-15 11:45:52 n=4 cores [47, 44, 41, 38] attempt 1; other users (60-s mean) 3.13
+n=4 core 47: sentinel median 0.9950, all 1.0190 1.0080 1.0110 0.9840 0.9910 0.9950 0.9990 0.9870 0.9950
+n=4 core 44: sentinel median 0.9970, all 1.0150 1.0080 1.0120 0.9840 0.9890 0.9930 0.9970 0.9770 0.9970
+n=4 core 41: sentinel median 0.9970, all 1.0180 1.0080 1.0120 0.9840 0.9910 0.9970 0.9990 0.9810 0.9940
+n=4 core 38: sentinel median 0.9980, all 1.0190 1.0060 1.0120 0.9830 0.9930 0.9960 1.0010 0.9820 0.9980
+#   accepted; max 1-s load of other users 5.7
+# 2026-12-15 11:46:22 n=3 cores [47, 44, 41] attempt 1; other users (60-s mean) 2.14
+#   repeated: no result from cores [47] (exit codes [1, 0, 0])
+# 2026-12-15 11:47:02 n=3 cores [47, 44, 41] attempt 2; other users (60-s mean) 1.69
+n=3 core 47: sentinel median 0.9940, all 1.0150 1.0110 1.0220 0.9840 0.9940 0.9940 0.9940 0.9890 0.9940
+n=3 core 44: sentinel median 0.9860, all 1.0080 1.0000 1.0130 0.9750 0.9860 0.9840 0.9860 0.9730 0.9830
+n=3 core 41: sentinel median 0.9880, all 1.0150 1.0030 1.0130 0.9760 0.9870 0.9880 0.9880 0.9760 0.9830
+#   accepted; max 1-s load of other users 6.4
+# 2026-12-15 11:47:32 n=3 cores [47, 44, 38] attempt 1; other users (60-s mean) 1.69
+n=3 core 47: sentinel median 0.9810, all 1.0010 0.9920 0.9970 0.9660 0.9770 0.9860 0.9810 0.9680 0.9810
+n=3 core 44: sentinel median 0.9830, all 1.0060 0.9940 1.0010 0.9730 0.9790 0.9850 0.9830 0.9730 0.9780
+n=3 core 38: sentinel median 0.9800, all 1.0060 0.9910 0.9990 0.9740 0.9770 0.9830 0.9790 0.9720 0.9800
+#   accepted; max 1-s load of other users 5.9
+# 2026-12-15 11:48:01 n=3 cores [47, 41, 38] attempt 1; other users (60-s mean) 1.72
+n=3 core 47: sentinel median 1.0030, all 1.0070 1.0100 1.0140 1.0000 0.9950 1.0030 1.0030 0.9830 0.9980
+n=3 core 41: sentinel median 0.9890, all 1.0090 0.9980 1.0070 0.9890 0.9780 0.9890 0.9870 0.9760 0.9880
+n=3 core 38: sentinel median 0.9910, all 1.0110 1.0000 1.0030 0.9890 0.9850 0.9910 0.9930 0.9750 0.9850
+#   accepted; max 1-s load of other users 6.4
+# 2026-12-15 11:48:31 n=3 cores [44, 41, 38] attempt 1; other users (60-s mean) 1.66
+n=3 core 44: sentinel median 1.0000, all 1.0190 1.0050 1.0140 0.9840 0.9940 1.0000 1.0020 0.9920 0.9960
+n=3 core 41: sentinel median 0.9840, all 1.0010 0.9910 0.9970 0.9700 0.9780 0.9840 0.9840 0.9710 0.9810
+n=3 core 38: sentinel median 0.9960, all 1.0160 1.0040 1.0090 0.9810 0.9880 0.9960 0.9990 0.9780 0.9940
+#   accepted; max 1-s load of other users 8.2
+# 2026-12-15 11:49:01 n=2 cores [47, 44] attempt 1; other users (60-s mean) 1.69
+#   repeated: no result from cores [44] (exit codes [0, 1])
+# 2026-12-15 11:49:41 n=2 cores [47, 44] attempt 2; other users (60-s mean) 1.76
+n=2 core 47: sentinel median 0.9870, all 1.0090 0.9970 1.0040 0.9730 0.9860 0.9900 0.9870 0.9720 0.9870
+n=2 core 44: sentinel median 0.9800, all 0.9990 0.9900 0.9940 0.9660 0.9770 0.9830 0.9800 0.9690 0.9770
+#   accepted; max 1-s load of other users 5.0
+# 2026-12-15 11:50:10 n=2 cores [41, 38] attempt 1; other users (60-s mean) 1.64
+n=2 core 41: sentinel median 0.9930, all 1.0100 1.0010 1.0090 0.9780 0.9860 0.9930 0.9930 0.9750 0.9890
+n=2 core 38: sentinel median 0.9910, all 1.0160 1.0040 1.0120 0.9800 0.9850 0.9910 0.9930 0.9780 0.9910
+#   accepted; max 1-s load of other users 5.8
+# 2026-12-15 11:50:40 n=1 cores [47] attempt 1; other users (60-s mean) 1.82
+n=1 core 47: sentinel median 0.9770, all 1.0000 0.9860 0.9970 0.9640 0.9760 0.9770 0.9810 0.9630 0.9730
+#   accepted; max 1-s load of other users 6.5
+# 2026-12-15 11:51:09 n=1 cores [44] attempt 1; other users (60-s mean) 1.85
+n=1 core 44: sentinel median 0.9830, all 0.9990 0.9930 0.9940 0.9680 0.9790 0.9830 0.9830 0.9660 0.9830
+#   accepted; max 1-s load of other users 5.8
+# 2026-12-15 11:51:38 n=1 cores [41] attempt 1; other users (60-s mean) 1.61
+n=1 core 41: sentinel median 0.9790, all 1.0020 0.9900 0.9960 0.9670 0.9780 0.9780 0.9820 0.9700 0.9790
+#   accepted; max 1-s load of other users 6.3
+# 2026-12-15 11:52:07 n=1 cores [38] attempt 1; other users (60-s mean) 1.64
+n=1 core 38: sentinel median 0.9860, all 1.0100 0.9940 1.0010 0.9710 0.9890 0.9860 0.9860 0.9710 0.9790
+#   accepted; max 1-s load of other users 4.7
+# 2026-12-15 11:52:36 done

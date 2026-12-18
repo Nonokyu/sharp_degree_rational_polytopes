@@ -1,0 +1,31 @@
+143 instances
+       id   family error proj_identical routes_meet  diff_ENUM_X diff_ENUM_LP
+  V_const  V_const    NA           TRUE        TRUE 0.000000e+00 0.000000e+00
+ V_lowdim V_lowdim    NA           TRUE        TRUE 0.000000e+00 0.000000e+00
+     V_cz     V_cz    NA           TRUE        TRUE 8.326673e-17 8.326673e-17
+   V_diag   V_diag    NA           TRUE        TRUE 5.551115e-17 5.551115e-17
+   V_open   V_open    NA           TRUE        TRUE 5.551115e-17 5.551115e-17
+ diff_ENUM_LEX diff_threshold known_lower known_upper known_upper_err
+  0.000000e+00   0.000000e+00          NA          NA              NA
+  0.000000e+00   0.000000e+00          NA          NA              NA
+  8.326673e-17   8.326673e-17          NA          NA              NA
+  5.551115e-17   5.551115e-17          NA          NA              NA
+  5.551115e-17   5.551115e-17          NA          NA              NA
+ known_type search_excess exq_meet exq_upper_attained    exq_upper_type dim_T
+         NA  0.000000e+00       NA                 NA              <NA>     2
+         NA  5.551115e-17       NA                 NA              <NA>     2
+         NA  2.220446e-16       NA                 NA              <NA>     2
+         NA  3.330669e-16     TRUE               TRUE vertex+t_equals_1     4
+         NA  1.110223e-16     TRUE              FALSE        closure_RD     3
+ faces_S_not_inj faces_phi0 faces_L0 edges_Ne0 n_sqrt n_face   t1
+               0          1        0         4      0      0 TRUE
+               0          0        0         0      0      0 TRUE
+               0          0        0         0      0      0 TRUE
+              14         16        1         6      0      0 TRUE
+               2          2        1         1      0      0 TRUE
+        lower_type        upper_type statuses
+ vertex+t_equals_1 vertex+t_equals_1     <NA>
+   edge_stationary            vertex     <NA>
+            vertex   edge_stationary     <NA>
+            vertex vertex+t_equals_1     <NA>
+            vertex vertex+t_equals_1     <NA>

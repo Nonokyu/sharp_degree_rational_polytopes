@@ -1,0 +1,81 @@
+2026-12-15 09:33:42 start: 299 tasks, 0 done, 299 pending; core 38 host server
+2026-12-15 09:33:42 blocked design: 48 blocks, 48 pending
+2026-12-15 09:34:48 window 1 opened; other cores (60 s mean) 1.564 ; cores of this run in a window 4
+2026-12-15 09:35:03 sentinel baseline 0.942999999999998 [0.942999999999998, 0.942000000000007, 0.953000000000003, 0.943000000000012, 0.942999999999998]
+2026-12-15 09:41:34 interference during t00175 block r1_B2_nT256_P02_N8 ( 1 ) - block discarded
+2026-12-15 09:41:37 closing sentinel failed None None - requeue 5 blocks
+2026-12-15 09:41:37 window 1 closed: interference ; pending blocks 48
+2026-12-15 09:41:41 window 2 opened; other cores (60 s mean) 7.851 ; cores of this run in a window 2
+2026-12-15 09:41:42 window 2 rejected by sentinel None None
+2026-12-15 09:47:52 window 3 opened; other cores (60 s mean) 3.127 ; cores of this run in a window 4
+2026-12-15 09:54:37 interference during t00175 block r1_B2_nT256_P02_N8 ( 2 ) - block discarded
+2026-12-15 09:54:40 closing sentinel failed None None - requeue 5 blocks
+2026-12-15 09:54:40 window 3 closed: interference ; pending blocks 48
+2026-12-15 09:54:45 window 4 opened; other cores (60 s mean) 5.755 ; cores of this run in a window 3
+2026-12-15 09:54:46 window 4 rejected by sentinel None None
+2026-12-15 09:56:50 window 5 opened; other cores (60 s mean) 3.47 ; cores of this run in a window 4
+2026-12-15 09:57:58 interference during t00013 block r1_B2_nT128_P02_N8 ( 1 ) - block discarded
+2026-12-15 09:57:58 window 5 closed: interference ; pending blocks 48
+2026-12-15 09:58:13 window 6 opened; other cores (60 s mean) 5.325 ; cores of this run in a window 2
+2026-12-15 09:58:14 window 6 rejected by sentinel None None
+2026-12-15 10:00:18 window 7 opened; other cores (60 s mean) 3.434 ; cores of this run in a window 4
+2026-12-15 10:00:43 interference during t00012 block r1_B2_nT128_P02_N8 ( 2 ) - block discarded
+2026-12-15 10:00:43 window 7 closed: interference ; pending blocks 48
+2026-12-15 10:00:47 window 8 opened; other cores (60 s mean) 3.483 ; cores of this run in a window 4
+2026-12-15 10:02:40 interference during t00015 block r1_B2_nT128_P02_N8 ( 3 ) - block discarded
+2026-12-15 10:02:40 window 8 closed: interference ; pending blocks 48
+2026-12-15 10:02:44 window 9 opened; other cores (60 s mean) 3.51 ; cores of this run in a window 4
+2026-12-15 10:03:14 interference during t00012 block r1_B2_nT128_P02_N8 ( 4 ) - block discarded
+2026-12-15 10:03:14 window 9 closed: interference ; pending blocks 48
+2026-12-15 10:03:18 window 10 opened; other cores (60 s mean) 3.46 ; cores of this run in a window 4
+2026-12-15 10:07:27 interference during t00015 block r1_B2_nT128_P02_N8 ( 5 ) - block discarded
+2026-12-15 10:07:27 window 10 closed: interference ; pending blocks 48
+2026-12-15 10:07:32 window 11 opened; other cores (60 s mean) 3.302 ; cores of this run in a window 4
+2026-12-15 10:07:46 interference during t00011 block r1_B2_nT128_P02_N8 ( 6 ) - block discarded
+2026-12-15 10:07:46 window 11 closed: interference ; pending blocks 48
+2026-12-15 10:08:41 window 12 opened; other cores (60 s mean) 3.489 ; cores of this run in a window 4
+2026-12-15 10:12:21 interference during t00015 block r1_B2_nT128_P02_N8 ( 7 ) - block discarded
+2026-12-15 10:12:21 window 12 closed: interference ; pending blocks 48
+2026-12-15 10:12:26 window 13 opened; other cores (60 s mean) 5.935 ; cores of this run in a window 3
+2026-12-15 10:12:27 window 13 rejected by sentinel None None
+2026-12-15 10:14:32 window 14 opened; other cores (60 s mean) 4.951 ; cores of this run in a window 3
+2026-12-15 10:14:46 interference during t00011 block r1_B2_nT128_P02_N8 ( 8 ) - block discarded
+2026-12-15 10:14:46 window 14 closed: interference ; pending blocks 48
+2026-12-15 10:14:51 window 15 opened; other cores (60 s mean) 5.008 ; cores of this run in a window 2
+2026-12-15 10:18:00 interference during t00015 block r1_B2_nT128_P02_N8 ( 9 ) - block discarded
+2026-12-15 10:18:00 window 15 closed: interference ; pending blocks 48
+2026-12-15 10:18:04 window 16 opened; other cores (60 s mean) 4.581 ; cores of this run in a window 3
+2026-12-15 10:18:13 interference during t00011 block r1_B2_nT128_P02_N8 ( 10 ) - block discarded
+2026-12-15 10:18:13 window 16 closed: interference ; pending blocks 48
+2026-12-15 10:18:28 window 17 opened; other cores (60 s mean) 6.347 ; cores of this run in a window 1
+2026-12-15 10:19:54 interference during t00015 block r1_B2_nT128_P02_N8 ( 11 ) - block discarded
+2026-12-15 10:19:54 window 17 closed: interference ; pending blocks 48
+2026-12-15 10:19:59 window 18 opened; other cores (60 s mean) 6.973 ; cores of this run in a window 2
+2026-12-15 10:20:00 window 18 rejected by sentinel None None
+2026-12-15 10:24:45 window 19 opened; other cores (60 s mean) 3.804 ; cores of this run in a window 4
+2026-12-15 10:25:33 interference during t00012 block r1_B2_nT128_P02_N8 ( 12 ) - block discarded
+2026-12-15 10:25:33 window 19 closed: interference ; pending blocks 48
+2026-12-15 10:25:38 window 20 opened; other cores (60 s mean) 6.03 ; cores of this run in a window 2
+2026-12-15 10:25:39 window 20 rejected by sentinel None None
+2026-12-15 10:29:14 window 21 opened; other cores (60 s mean) 4.637 ; cores of this run in a window 3
+2026-12-15 10:29:31 interference during t00011 block r1_B2_nT128_P02_N8 ( 13 ) - block discarded
+2026-12-15 10:29:31 window 21 closed: interference ; pending blocks 48
+2026-12-15 10:30:01 window 22 opened; other cores (60 s mean) 3.803 ; cores of this run in a window 4
+2026-12-15 10:30:33 interference during t00012 block r1_B2_nT128_P02_N8 ( 14 ) - block discarded
+2026-12-15 10:30:33 window 22 closed: interference ; pending blocks 48
+2026-12-15 10:30:38 window 23 opened; other cores (60 s mean) 4.942 ; cores of this run in a window 3
+2026-12-15 10:30:39 window 23 rejected by sentinel None None
+2026-12-15 10:37:10 window 24 opened; other cores (60 s mean) 4.083 ; cores of this run in a window 3
+2026-12-15 10:42:30 interference during t00171 block r1_B1_OS5_02 ( 1 ) - block discarded
+2026-12-15 10:42:33 closing sentinel failed None None - requeue 4 blocks
+2026-12-15 10:42:33 window 24 closed: interference ; pending blocks 48
+2026-12-15 10:42:38 window 25 opened; other cores (60 s mean) 6.259 ; cores of this run in a window 1
+2026-12-15 10:42:39 window 25 rejected by sentinel None None
+2026-12-15 10:46:38 window 26 opened; other cores (60 s mean) 6.709 ; cores of this run in a window 1
+2026-12-15 10:57:15 interference during t00175 block r1_B2_nT256_P02_N8 ( 3 ) - block discarded
+2026-12-15 10:57:18 closing sentinel failed None None - requeue 5 blocks
+2026-12-15 10:57:18 window 26 closed: interference ; pending blocks 48
+2026-12-15 11:01:03 window 27 opened; other cores (60 s mean) 5.122 ; cores of this run in a window 2
+2026-12-15 11:01:06 worker rule: no new block (other cores 5.052 ; cores of this run 3 )
+2026-12-15 11:01:06 window 27 closed: load ; pending blocks 48
+2026-12-15 11:01:19 window 28 opened; other cores (60 s mean) 3.493 ; cores of this run in a window 4

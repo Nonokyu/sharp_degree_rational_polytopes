@@ -1,0 +1,27 @@
+# server environment (2026-12-11T13:22:05+09:00)
+Linux server 6.8.0-151-generic #151-Ubuntu SMP PREEMPT_DYNAMIC Wed Nov 11 01:28:36 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+CPU(s):                                  48
+Model name:                              AMD EPYC 9274F 24-Core Processor
+Thread(s) per core:                      1
+Socket(s):                               2
+CPU(s) scaling MHz:                      72%
+CPU max MHz:                             4304.1870
+CPU min MHz:                             1500.0000
+schedutil
+               total        used        free      shared  buff/cache   available
+Mem:             755          37         490           4         236         717
+
+R version 4.4.3 (2025-02-28) 
+Rcpp 1.1.2 
+gmp 0.7.5.1 
+rcdd NA 
+jsonlite 2.0.0 
+La_library: $ENV/lib/libopenblasp-r0.3.34.so 
+python 3.11.18
+pyscipopt 6.3.0
+SCIP 10.0
+cddlib-1!0.94n-h41055cf_1
+gmp-6.3.0-hfd2156b_3
+libopenblas-0.3.34-pthreads_hf13c14d_2
+python-3.11.18-h5f976f7_0_cpython
+r-base-4.4.3-h06db8f6_16
